@@ -125,9 +125,9 @@ ProjectMember {
 
 ## ⏰ Dicas de Gestão de Tempo
 
-- Dia 1: Configuração inicial, modelagem de dados e autenticação
-- Dia 2: Implementação das funcionalidades principais do backend
-- Dia 3: Frontend e integração final
+- Dias 1-2: Configuração inicial, modelagem de dados e autenticação
+- Dias 3-4: Implementação das funcionalidades principais do backend
+- Dias 5-6: Frontend e integração final
 
 ## 🎁 Diferenciais (Opcionais)
 
